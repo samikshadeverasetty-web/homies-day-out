@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mission Timeline</title>
+
+<link rel="stylesheet" href="style.css">
+
+<style>
+
+body{
+    margin:0;
+    font-family:Poppins,sans-serif;
+    background:linear-gradient(135deg,#090b1a,#141e30,#1b2735);
+    color:white;
+    overflow-x:hidden;
+}
+
+.container{
+    width:90%;
+    max-width:900px;
+    margin:50px auto;
+}
+
+h1{
+    text-align:center;
+    font-size:48px;
+    color:#00d4ff;
+    margin-bottom:10px;
+}
+
+.subtitle{
+    text-align:center;
+    color:#ccc;
+    margin-bottom:50px;
+}
+
+.card{
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(18px);
+    border-radius:20px;
+    padding:25px;
+    margin:25px 0;
+    box-shadow:0 0 25px rgba(0,212,255,.2);
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-8px) scale(1.02);
+    box-shadow:0 0 35px rgba(123,97,255,.5);
+}
+
+.time{
+    color:#FFD700;
+    font-size:24px;
+    font-weight:bold;
+}
+
+.place{
+    font-size:30px;
+    margin:10px 0;
+}
+
+.desc{
+    color:#ddd;
+    font-size:18px;
+    line-height:1.6;
+}
+
+a{
+    display:inline-block;
+    margin-top:15px;
+    text-decoration:none;
+    background:linear-gradient(90deg,#7b61ff,#00d4ff);
+    color:white;
+    padding:12px 22px;
+    border-radius:10px;
+    transition:.3s;
+}
+
+a:hover{
+    transform:scale(1.05);
+}
+
+.footer{
+    margin:70px 0;
+    text-align:center;
+}
+
+.footer h2{
+    color:#FFD700;
+    font-size:42px;
+}
+
+.footer p{
+    font-size:22px;
+    color:#ddd;
+    line-height:1.8;
+}
+
+button{
+    margin-top:30px;
+    padding:18px 40px;
+    font-size:20px;
+    border:none;
+    border-radius:15px;
+    cursor:pointer;
+    color:white;
+    background:linear-gradient(90deg,#ff4b8b,#7b61ff);
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.08);
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🚀 Operation Homies</h1>
+
+<div class="subtitle">
+Mission Date • 5 July 2026
+</div>
+
+<div class="card">
+<div class="time">🕥 10:30 AM</div>
+<div class="place">🏠 Start From Home</div>
+<div class="desc">
+Everyone starts from their home and gets ready for an unforgettable day!
+</div>
+</div>
+
+<div class="card">
+<div class="time">🕚 11:00 AM</div>
+<div class="place">🛍️ Inorbit Mall</div>
+<div class="desc">
+Meet everyone here and begin the adventure together.
+</div>
+
+<a target="_blank"
+href="https://maps.google.com/?q=Inorbit+Mall+Visakhapatnam">
+Open in Google Maps
+</a>
+
+</div>
+
+<div class="card">
+
+<div class="time">🛒 Next Stop</div>
+
+<div class="place">CMR Shopping Mall</div>
+
+<div class="desc">
+Shopping, fun, photos and lots of laughter.
+</div>
+
+<a target="_blank"
+href="https://maps.google.com/?q=CMR+Shopping+Mall+Visakhapatnam">
+Open in Google Maps
+</a>
+
+</div>
+
+<div class="card">
+
+<div class="time">🌊 Beach Time</div>
+
+<div class="place">RK Beach</div>
+
+<div class="desc">
+Relax, click amazing pictures, enjoy the breeze and make memories.
+</div>
+
+<a target="_blank"
+href="https://maps.google.com/?q=RK+Beach+Visakhapatnam">
+Open in Google Maps
+</a>
+
+</div>
+
+<div class="card">
+
+<div class="time">🍰 4:00 PM</div>
+
+<div class="place">Red Velvet</div>
+
+<div class="desc">
+The perfect ending with delicious food, desserts and unforgettable conversations.
+Everything should be completed before <b>5:30 PM</b>.
+</div>
+
+<a target="_blank"
+href="https://maps.google.com/?q=Red+Velvet+Visakhapatnam">
+Open in Google Maps
+</a>
+
+</div>
+
+<div class="footer">
+
+<h2>❤️ One Last Mission ❤️</h2>
+
+<p>
+
+One day.
+
+Six friends.
+
+Countless memories.
+
+<br><br>
+
+This day won't be complete without YOU.
+
+We planned this day with all six of us in mind.
+
+So...
+
+<b>You MUST attend!</b>
+
+🎉
+
+</p>
+
+<button onclick="celebrate()">
+
+🎊 I'M COMING!
+
+</button>
+
+</div>
+
+</div>
+
+<script>
+
+function celebrate(){
+
+alert("Mission Accepted! ❤️ See you on 5 July 2026 🎉");
+
+}
+
+</script>
+
+</body>
+</html>
