@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mission Briefing</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+overflow:hidden;
+}
+
+.card{
+
+width:90%;
+max-width:900px;
+
+padding:45px;
+
+text-align:center;
+
+background:rgba(255,255,255,.08);
+
+backdrop-filter:blur(18px);
+
+border-radius:25px;
+
+box-shadow:0 0 40px rgba(0,212,255,.3);
+
+animation:appear 1.2s ease;
+}
+
+@keyframes appear{
+from{
+opacity:0;
+transform:translateY(60px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+.title{
+
+font-size:52px;
+color:#00d4ff;
+margin-bottom:25px;
+}
+
+.info{
+
+font-size:22px;
+color:white;
+line-height:45px;
+}
+
+.highlight{
+
+color:#FFD700;
+font-weight:bold;
+}
+
+button{
+
+margin-top:40px;
+padding:18px 45px;
+
+font-size:20px;
+
+border:none;
+
+border-radius:15px;
+
+cursor:pointer;
+
+background:linear-gradient(90deg,#7b61ff,#00d4ff);
+
+color:white;
+
+transition:.4s;
+}
+
+button:hover{
+
+transform:scale(1.08);
+
+box-shadow:0 0 30px cyan;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="stars"></div>
+
+<div class="card">
+
+<div class="title">
+🛰️ OPERATION HOMIES
+</div>
+
+<div class="info">
+
+📅 Date:
+<span class="highlight">
+5 July 2026
+</span>
+
+<br><br>
+
+🎯 Objective:
+
+Create unforgettable memories together.
+
+<br><br>
+
+👥 Team Size:
+
+6 Legends ❤️
+
+<br><br>
+
+🚗 Status:
+
+Mission Ready
+
+<br><br>
+
+⭐ Success Condition:
+
+Everyone shows up.
+
+</div>
+
+<button onclick="window.location='schedule.html'">
+
+Continue Mission →
+
+</button>
+
+</div>
+
+</body>
+</html>

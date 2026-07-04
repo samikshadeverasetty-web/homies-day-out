@@ -1,0 +1,142 @@
+/* Google Font */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    background:linear-gradient(-45deg,#09090f,#14142b,#1f1147,#0c2b5e);
+    background-size:400% 400%;
+    animation:bgMove 12s ease infinite;
+}
+
+@keyframes bgMove{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+/* Stars */
+.stars{
+    position:absolute;
+    width:100%;
+    height:100%;
+    background-image:
+    radial-gradient(white 1px, transparent 1px),
+    radial-gradient(#9cf 1px, transparent 1px);
+    background-size:70px 70px,120px 120px;
+    background-position:0 0,40px 60px;
+    animation:starsMove 80s linear infinite;
+    opacity:.35;
+}
+
+@keyframes starsMove{
+    from{transform:translateY(0);}
+    to{transform:translateY(-500px);}
+}
+
+/* Login Card */
+.login-box{
+    width:420px;
+    padding:40px;
+    border-radius:25px;
+    text-align:center;
+
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(18px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    box-shadow:
+    0 0 40px rgba(123,97,255,.4),
+    0 0 100px rgba(0,212,255,.2);
+
+    animation:fadeUp 1s ease;
+}
+
+@keyframes fadeUp{
+    from{
+        opacity:0;
+        transform:translateY(40px);
+    }
+    to{
+        opacity:1;
+        transform:translateY(0);
+    }
+}
+
+h3{
+    color:#00d4ff;
+    letter-spacing:3px;
+    margin-bottom:15px;
+}
+
+h1{
+    color:white;
+    font-size:42px;
+    margin-bottom:12px;
+}
+
+.login-box p{
+    color:#dddddd;
+    margin-bottom:30px;
+}
+
+input{
+    width:100%;
+    padding:16px;
+    margin:12px 0;
+
+    border:none;
+    outline:none;
+
+    border-radius:12px;
+
+    background:rgba(255,255,255,.12);
+
+    color:white;
+
+    font-size:16px;
+}
+
+input::placeholder{
+    color:#cfcfcf;
+}
+
+button{
+    width:100%;
+    padding:16px;
+    margin-top:20px;
+
+    border:none;
+    border-radius:12px;
+
+    cursor:pointer;
+
+    font-size:17px;
+    font-weight:bold;
+
+    background:linear-gradient(90deg,#7b61ff,#00d4ff);
+
+    color:white;
+
+    transition:.35s;
+}
+
+button:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 25px #7b61ff;
+}
+
+#error{
+    margin-top:18px;
+    color:#ff7070;
+    font-weight:600;
+}

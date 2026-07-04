@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Jackpot</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+<style>
+
+body{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    overflow:hidden;
+}
+
+.container{
+
+    width:90%;
+    max-width:800px;
+
+    padding:50px;
+
+    border-radius:25px;
+
+    text-align:center;
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(18px);
+
+    box-shadow:0 0 40px rgba(123,97,255,.4);
+
+    animation:fade 1.5s;
+}
+
+@keyframes fade{
+
+from{
+
+opacity:0;
+transform:scale(.8);
+
+}
+
+to{
+
+opacity:1;
+transform:scale(1);
+
+}
+
+}
+
+h1{
+
+font-size:60px;
+margin-bottom:20px;
+
+color:#FFD700;
+
+animation:glow 1.5s infinite alternate;
+
+}
+
+@keyframes glow{
+
+from{
+
+text-shadow:0 0 10px gold;
+
+}
+
+to{
+
+text-shadow:0 0 30px orange,
+0 0 60px gold;
+
+}
+
+}
+
+h2{
+
+font-size:40px;
+color:white;
+margin-bottom:25px;
+
+}
+
+p{
+
+font-size:22px;
+
+line-height:40px;
+
+color:#ddd;
+
+}
+
+button{
+
+margin-top:40px;
+
+padding:18px 45px;
+
+font-size:20px;
+
+border:none;
+
+border-radius:15px;
+
+cursor:pointer;
+
+background:linear-gradient(90deg,#7b61ff,#00d4ff);
+
+color:white;
+
+transition:.4s;
+
+}
+
+button:hover{
+
+transform:scale(1.08);
+
+box-shadow:0 0 30px cyan;
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="stars"></div>
+
+<div class="container">
+
+<h1>🎉 YOU HIT THE JACKPOT 🎉</h1>
+
+<h2 id="welcome"></h2>
+
+<p>
+
+Congratulations!
+
+You've officially unlocked an unforgettable day with your homies.
+
+Laughter.
+
+Shopping.
+
+Beach.
+
+Food.
+
+Memories.
+
+And lots of fun!
+
+</p>
+
+<button onclick="nextPage()">
+
+🚀 Reveal The Adventure
+
+</button>
+
+</div>
+
+<script>
+
+let user=localStorage.getItem("username");
+
+user=user.charAt(0).toUpperCase()+user.slice(1);
+
+document.getElementById("welcome").innerHTML=
+"Welcome Agent "+user+" ❤️";
+
+function nextPage(){
+
+window.location.href="mission.html";
+
+}
+
+</script>
+
+</body>
+
+</html>
